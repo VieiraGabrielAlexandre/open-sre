@@ -6,7 +6,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/VieiraGabrielAlexandre/internal/evidence"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/evidence"
 )
 
 // MarkdownRenderer renders an AuditReport as Markdown.

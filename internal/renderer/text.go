@@ -6,7 +6,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/VieiraGabrielAlexandre/internal/evidence"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/evidence"
 )
 
 // TextRenderer renders an AuditReport as human-readable terminal text.

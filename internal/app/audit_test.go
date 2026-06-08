@@ -8,7 +8,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/VieiraGabrielAlexandre/internal/app"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/app"
 )
 
 func TestAudit_GoGinPostgres(t *testing.T) {

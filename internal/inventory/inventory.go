@@ -1,9 +1,9 @@
 package inventory
 
 import (
-	"github.com/VieiraGabrielAlexandre/internal/detector"
-	"github.com/VieiraGabrielAlexandre/internal/evidence"
-	"github.com/VieiraGabrielAlexandre/internal/scanner"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/detector"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/evidence"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/scanner"
 )
 
 const minConfidence = 10

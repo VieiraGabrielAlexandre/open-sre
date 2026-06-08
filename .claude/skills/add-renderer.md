@@ -15,7 +15,7 @@ package renderer
 
 import (
     "io"
-    "github.com/VieiraGabrielAlexandre/internal/evidence"
+    "github.com/VieiraGabrielAlexandre/open-sre/internal/evidence"
 )
 
 // MyFormatRenderer renders an AuditReport as MyFormat.

@@ -8,10 +8,10 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/VieiraGabrielAlexandre/internal/evidence"
-	"github.com/VieiraGabrielAlexandre/internal/inventory"
-	"github.com/VieiraGabrielAlexandre/internal/rules"
-	"github.com/VieiraGabrielAlexandre/internal/scanner"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/evidence"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/inventory"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/rules"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/scanner"
 )
 
 func buildEnv(t *testing.T, files map[string]string) (*scanner.Scanner, *inventory.Inventory) {

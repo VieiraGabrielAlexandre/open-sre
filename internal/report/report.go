@@ -1,11 +1,11 @@
 package report
 
 import (
-	"github.com/VieiraGabrielAlexandre/internal/evidence"
-	"github.com/VieiraGabrielAlexandre/internal/inventory"
-	"github.com/VieiraGabrielAlexandre/internal/rules"
-	"github.com/VieiraGabrielAlexandre/internal/scanner"
-	"github.com/VieiraGabrielAlexandre/internal/score"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/evidence"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/inventory"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/rules"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/scanner"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/score"
 )
 
 // Generate runs all rules and produces a full AuditReport.

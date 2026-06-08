@@ -6,10 +6,10 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/VieiraGabrielAlexandre/internal/inventory"
-	"github.com/VieiraGabrielAlexandre/internal/renderer"
-	"github.com/VieiraGabrielAlexandre/internal/report"
-	"github.com/VieiraGabrielAlexandre/internal/scanner"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/inventory"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/renderer"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/report"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/scanner"
 )
 
 // AuditOptions configures an audit run.
