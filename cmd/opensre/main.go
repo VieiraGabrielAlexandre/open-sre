@@ -6,7 +6,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/VieiraGabrielAlexandre/internal/app"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/app"
 )
 
 var version = "0.1.0"

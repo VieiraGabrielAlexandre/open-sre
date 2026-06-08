@@ -1,6 +1,6 @@
 # OpenSRE
 
-[![CI](https://github.com/VieiraGabrielAlexandre/actions/workflows/ci.yml/badge.svg)](https://github.com/VieiraGabrielAlexandre/actions/workflows/ci.yml)
+[![CI](https://github.com/opensre/opensre/actions/workflows/ci.yml/badge.svg)](https://github.com/opensre/opensre/actions/workflows/ci.yml)
 [![Go Version](https://img.shields.io/badge/go-1.22-blue)](https://go.dev)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
@@ -13,7 +13,7 @@
 ## Installation
 
 ```bash
-git clone https://github.com/VieiraGabrielAlexandre
+git clone https://github.com/VieiraGabrielAlexandre/open-sre
 cd opensre
 go build -o opensre ./cmd/opensre
 ```
@@ -44,6 +44,53 @@ opensre audit . --fail-under 70
 | `--format text\|markdown` | Output format (default: text) |
 | `--fail-under <n>` | Exit code 2 if score < n |
 | `--verbose` / `-v` | Show detailed evidence |
+
+---
+
+## Build e testes locais
+
+### Pré-requisito
+
+```bash
+go version   # Go 1.22 ou superior
+```
+
+Se não tiver Go instalado: [go.dev/dl](https://go.dev/dl/)
+
+### Passo a passo
+
+```bash
+# 1. Clonar o repositório
+git clone https://github.com/VieiraGabrielAlexandre/open-sre
+cd open-sre
+
+# 2. Baixar dependências
+go mod tidy
+
+# 3. Rodar os testes
+make test
+# ou diretamente:
+go test ./... -race -count=1
+
+# 4. Compilar o binário
+make build
+# ou diretamente:
+go build -o opensre ./cmd/opensre
+
+# 5. Testar com o projeto de exemplo incluído
+make audit-demo
+```
+
+Saída esperada dos testes:
+
+```
+ok  github.com/VieiraGabrielAlexandre/open-sre/internal/app
+ok  github.com/VieiraGabrielAlexandre/open-sre/internal/detector
+ok  github.com/VieiraGabrielAlexandre/open-sre/internal/renderer
+ok  github.com/VieiraGabrielAlexandre/open-sre/internal/rules
+ok  github.com/VieiraGabrielAlexandre/open-sre/internal/scanner
+ok  github.com/VieiraGabrielAlexandre/open-sre/internal/score
+```
 
 ---
 
@@ -147,14 +194,7 @@ Inventory → Evidence → Rules → Score → Report
 
 ---
 
-## Roadmap
 
-- [ ] More languages: Ruby, Rust, .NET
-- [ ] More rules: rate limiting, circuit breaker, SLO definitions
-- [ ] JSON output format
-- [ ] SARIF output for GitHub Code Scanning
-- [ ] Plugin system for custom rules
-- [ ] AI-powered suggestions (optional plug-in)
 
 ---
 

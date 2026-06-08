@@ -1,7 +1,7 @@
 package score
 
 import (
-	"github.com/VieiraGabrielAlexandre/internal/evidence"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/evidence"
 )
 
 // CategoryWeight defines the weight of each category in the overall score.

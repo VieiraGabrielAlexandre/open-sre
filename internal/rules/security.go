@@ -3,9 +3,9 @@ package rules
 import (
 	"strings"
 
-	"github.com/VieiraGabrielAlexandre/internal/evidence"
-	"github.com/VieiraGabrielAlexandre/internal/inventory"
-	"github.com/VieiraGabrielAlexandre/internal/scanner"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/evidence"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/inventory"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/scanner"
 )
 
 // SecretsHygieneRule checks for hardcoded secrets and good secret management practices.

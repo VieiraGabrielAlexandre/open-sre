@@ -8,8 +8,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/VieiraGabrielAlexandre/internal/detector"
-	"github.com/VieiraGabrielAlexandre/internal/scanner"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/detector"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/scanner"
 )
 
 func buildScanner(t *testing.T, files map[string]string) *scanner.Scanner {

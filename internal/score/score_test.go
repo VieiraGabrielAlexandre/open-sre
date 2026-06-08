@@ -5,8 +5,8 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/VieiraGabrielAlexandre/internal/evidence"
-	"github.com/VieiraGabrielAlexandre/internal/score"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/evidence"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/score"
 )
 
 func TestCalculate_AllPass(t *testing.T) {

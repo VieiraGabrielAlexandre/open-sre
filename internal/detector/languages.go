@@ -3,8 +3,8 @@ package detector
 import (
 	"fmt"
 
-	"github.com/VieiraGabrielAlexandre/internal/evidence"
-	"github.com/VieiraGabrielAlexandre/internal/scanner"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/evidence"
+	"github.com/VieiraGabrielAlexandre/open-sre/internal/scanner"
 )
 
 // GoDetector detects the Go language.

@@ -1,4 +1,4 @@
-module github.com/VieiraGabrielAlexandre
+module github.com/VieiraGabrielAlexandre/open-sre
 
 go 1.22
 
